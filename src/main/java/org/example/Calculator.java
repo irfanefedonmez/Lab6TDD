@@ -30,7 +30,7 @@ public class Calculator {
 
     public int divide(int divide1, int divide2)
     {
-        if (divide1 == Integer.MAX_VALUE || divide2 == Integer.MAX_VALUE)
+        if (divide1 == Integer.MAX_VALUE || divide2 == 0)
         {
             throw new ArithmeticException("value out of range");
         }

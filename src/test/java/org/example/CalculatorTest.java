@@ -63,7 +63,7 @@ public class CalculatorTest {
     @Test
     public void testdivide_Fail()
     {
-        Exception ex = assertThrows(ArithmeticException.class, ()-> calc.divide(Integer.MAX_VALUE,1));
+        Exception ex = assertThrows(ArithmeticException.class, ()-> calc.divide(Integer.MAX_VALUE,0));
         assertEquals("value out of range", ex.getMessage());
     }
 
